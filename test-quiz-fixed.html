@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Quiz - MKG Capital Group</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f5f5f5;
+        }
+        .quiz-container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .quiz-question {
+            margin-bottom: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 6px;
+        }
+        .quiz-options label {
+            display: block;
+            margin: 8px 0;
+            padding: 8px;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.2s;
+        }
+        .quiz-options label:hover {
+            background: #e9ecef;
+        }
+        .btn {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            background: linear-gradient(135deg, #0056b3, #004085);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0,123,255,0.3);
+        }
+        .quiz-result {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-align: center;
+            display: none;
+        }
+        .quiz-result.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .quiz-result.fail {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; color: #333;">Test Quiz Functionality</h1>
+
+    <div class="quiz-container">
+        <h3>Quiz Test - Lesson 1</h3>
+        <div class="quiz-question">
+            <p><strong>1.</strong> Apa yang dimaksud dengan Forex?</p>
+            <div class="quiz-options">
+                <label><input type="radio" name="q1" value="a"> a) Pasar saham lokal</label>
+                <label><input type="radio" name="q1" value="b"> b) Pasar pertukaran mata uang asing</label>
+                <label><input type="radio" name="q1" value="c"> c) Pasar komoditas</label>
+                <label><input type="radio" name="q1" value="d"> d) Pasar obligasi</label>
+            </div>
+        </div>
+
+        <div class="quiz-question">
+            <p><strong>2.</strong> Berapa jam pasar Forex buka dalam seminggu?</p>
+            <div class="quiz-options">
+                <label><input type="radio" name="q2" value="a"> a) 24 jam, 7 hari</label>
+                <label><input type="radio" name="q2" value="b"> b) 24 jam, 5 hari</label>
+                <label><input type="radio" name="q2" value="c"> c) 12 jam, 5 hari</label>
+                <label><input type="radio" name="q2" value="d"> d) 8 jam, 5 hari</label>
+            </div>
+        </div>
+
+        <div class="quiz-question">
+            <p><strong>3.</strong> Apa yang dimaksud dengan PIP dalam trading Forex?</p>
+            <div class="quiz-options">
+                <label><input type="radio" name="q3" value="a"> a) Profit In Point</label>
+                <label><input type="radio" name="q3" value="b"> b) Percentage in Point</label>
+                <label><input type="radio" name="q3" value="c"> c) Price Interest Point</label>
+                <label><input type="radio" name="q3" value="d"> d) Point Investment Price</label>
+            </div>
+        </div>
+
+        <button class="btn" onclick="checkQuiz1()">Periksa Jawaban</button>
+        <div id="quiz-result-1" class="quiz-result"></div>
+    </div>
+
+    <!-- Load quiz functions -->
+    <script src="quiz-functions.js"></script>
+
+    <script>
+        // Test function to verify quiz is working
+        console.log('Quiz functions loaded:', typeof window.checkQuiz1);
+    </script>
+</body>
+</html>

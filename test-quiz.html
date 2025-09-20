@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Quiz - MKG Capital Group</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .quiz-container { max-width: 600px; margin: 20px auto; padding: 20px; border: 1px solid #ddd; }
+        .quiz-question { margin-bottom: 15px; }
+        .quiz-options label { display: block; margin: 5px 0; }
+        .btn { background: #007bff; color: white; padding: 10px 20px; border: none; cursor: pointer; }
+        .quiz-result { margin-top: 20px; padding: 10px; background: #f0f0f0; display: none; }
+    </style>
+</head>
+<body>
+    <h1>Test Quiz Functionality</h1>
+
+    <div class="quiz-container">
+        <h3>Quiz Test - Lesson 1</h3>
+        <div class="quiz-question">
+            <p><strong>1.</strong> Apa yang dimaksud dengan Forex?</p>
+            <div class="quiz-options">
+                <label><input type="radio" name="q1" value="a"> a) Pasar saham lokal</label>
+                <label><input type="radio" name="q1" value="b"> b) Pasar pertukaran mata uang asing</label>
+                <label><input type="radio" name="q1" value="c"> c) Pasar komoditas</label>
+                <label><input type="radio" name="q1" value="d"> d) Pasar obligasi</label>
+            </div>
+        </div>
+
+        <div class="quiz-question">
+            <p><strong>2.</strong> Berapa jam pasar Forex buka dalam seminggu?</p>
+            <div class="quiz-options">
+                <label><input type="radio" name="q2" value="a"> a) 24 jam, 7 hari</label>
+                <label><input type="radio" name="q2" value="b"> b) 24 jam, 5 hari</label>
+                <label><input type="radio" name="q2" value="c"> c) 12 jam, 5 hari</label>
+                <label><input type="radio" name="q2" value="d"> d) 8 jam, 5 hari</label>
+            </div>
+        </div>
+
+        <div class="quiz-question">
+            <p><strong>3.</strong> Apa yang dimaksud dengan PIP dalam trading Forex?</p>
+            <div class="quiz-options">
+                <label><input type="radio" name="q3" value="a"> a) Profit In Point</label>
+                <label><input type="radio" name="q3" value="b"> b) Percentage in Point</label>
+                <label><input type="radio" name="q3" value="c"> c) Price Interest Point</label>
+                <label><input type="radio" name="q3" value="d"> d) Point Investment Price</label>
+            </div>
+        </div>
+
+        <button class="btn" onclick="checkQuiz1()">Periksa Jawaban</button>
+        <div id="quiz-result-1" class="quiz-result"></div>
+    </div>
+
+    <!-- Load quiz functions -->
+    <script src="quiz-functions.js"></script>
+</body>
+</html>
